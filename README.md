@@ -61,4 +61,4 @@ Run the scripts from the repo folder, because they read the CSV files by relativ
 - This is descriptive analysis. It does not include predictive models or a train/test evaluation.
 
 ## What I learned
-Cleaning data with no header, choosing charts to match the question, and noticing that a chart's baseline can drive its conclusion. [Edit this in your own words.]
+Cleaning data with no header, choosing charts to match the question, and noticing that a chart's baseline can drive its conclusion. 
